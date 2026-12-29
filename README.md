@@ -11,7 +11,7 @@
 
 ## 🌐 Live Demo
 
-**[darshilking208.github.io/3d-skills-portfolio](https://darshilking208.github.io/3d-skills-portfolio/)**
+**[darshilking208.github.io/3d-skills-portfolio](https://DarshilPrajapati208.github.io/3d-skills-portfolio/)**
 
 ---
 
