@@ -108,4 +108,4 @@ saturnGroup.position.set(2.2, -0.2, -1); // x, y, z
 
 ## 📜 License
 
-MIT © [Darshill K. Prajapati](https://github.com/Darshilking208)
+MIT © [Darshill K. Prajapati](https://github.com/DarshilPrajapati208)
