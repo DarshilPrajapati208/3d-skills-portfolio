@@ -11,7 +11,7 @@
 
 ## 🌐 Live Demo
 
-**[darshilking208.github.io/3d-skills-portfolio](https://DarshilPrajapati208.github.io/3d-skills-portfolio/)**
+**[darshilprajapati208.github.io/3d-skills-portfolio](https://DarshilPrajapati208.github.io/3d-skills-portfolio/)**
 
 ---
 
@@ -54,7 +54,7 @@
 
 ```bash
 # Clone the repo
-git clone https://github.com/Darshilking208/3d-skills-portfolio.git
+git clone https://github.com/DarshilPrajapati208/3d-skills-portfolio.git
 
 # Open in browser
 cd 3d-skills-portfolio
